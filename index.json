@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-17T02:11:39.456Z",
+  "plugins": [
+    {
+      "id": "lang-zh-hant",
+      "name": "繁體中文",
+      "description": "将 QnCL 界面切换为繁體中文。语言插件，纯静态译文，不执行代码。",
+      "author": "QnCL",
+      "version": "1.0.0",
+      "permissions": [
+        "ui.language"
+      ],
+      "contributions": {
+        "language": {
+          "id": "zh-Hant",
+          "name": "繁體中文",
+          "file": "lang.json"
+        }
+      },
+      "repo": "wuu1212/qncl-lang-zh-hant",
+      "branch": "main",
+      "stars": 0,
+      "updatedAt": "2026-12-17T02:11:23.764Z"
+    },
+    {
+      "id": "lang-wenyan",
+      "name": "文言文",
+      "description": "将 QnCL 界面切换为文言文。语言插件，纯静态译文，不执行代码。",
+      "author": "QnCL",
+      "version": "1.0.0",
+      "permissions": [
+        "ui.language"
+      ],
+      "contributions": {
+        "language": {
+          "id": "wenyan",
+          "name": "文言文",
+          "file": "lang.json"
+        }
+      },
+      "repo": "wuu1212/qncl-lang-wenyan",
+      "branch": "main",
+      "stars": 0,
+      "updatedAt": "2026-12-17T02:11:37.472Z"
+    }
+  ]
+}
